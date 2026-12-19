@@ -7,5 +7,5 @@ authors:
     given-names: Dev
   - family-names: Jha
     given-names: Manas
-repository-code: "https://github.com/DevGami/projects/tree/main/04-ai-ml/heart-xai"
+repository-code: "https://github.com/DevGami/heart-xai"
 url: "https://heart-xai.streamlit.app"

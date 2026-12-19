@@ -8,3 +8,16 @@ __pycache__/
 *.pkl
 results/smoke/
 .optuna/
+
+# Shared rules from the former DevGami/projects repo
+node_modules/
+.env.local
+.env.*.local
+.next/
+e2e-report/
+test-results/
+*.mp3
+*.m4v
+.DS_Store
+Thumbs.db
+INTERVIEW_*.md
